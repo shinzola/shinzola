@@ -2,6 +2,10 @@
 
 💻 Desenvolvedor em constante evolução, formado como Técnico em Informática para Internet.<br>🎓 Cursando o 5º semestre de Análise e Desenvolvimento de Sistemas.<br>🚀 Apaixonado por tecnologia, criação de projetos e boas práticas de desenvolvimento.<br>📚 Sempre em busca de aprendizado contínuo e evolução profissional.<br>🎯 Disciplina, consistência e foco em resultados.
 
+## 🗂️ Portfólio
+
+**[rodrigo-noelli.vercel.app](https://rodrigo-noelli.vercel.app)**: meus sistemas no ar, para abrir e usar.
+
 ## 🌐 Socials:
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shinzola) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Rodrigo-Noelli-Duarte-47993627a) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@shinzola) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/theShinTv) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rodrigonoelli.duarte2018@gmail.com)
