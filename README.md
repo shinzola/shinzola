@@ -1,6 +1,6 @@
 # 💫 Rodrigo Noelli Duarte (Shinzola)
 
-💻 Desenvolvedor em constante evolução, formado como Técnico em Informática para Internet.<br>🎓 Cursando o 5º semestre de Análise e Desenvolvimento de Sistemas.<br>🚀 Apaixonado por tecnologia, criação de projetos e boas práticas de desenvolvimento.<br>📚 Sempre em busca de aprendizado contínuo e evolução profissional.<br>🎯 Disciplina, consistência e foco em resultados.
+💻 Desenvolvedor em constante evolução, formado como Técnico em Informática para Internet.<br>🎓 Formado em Análise e Desenvolvimento de Sistemas.<br>🚀 Apaixonado por tecnologia, criação de projetos e boas práticas de desenvolvimento.<br>📚 Sempre em busca de aprendizado contínuo e evolução profissional.<br>🎯 Disciplina, consistência e foco em resultados.
 
 ## 🗂️ Portfólio
 
